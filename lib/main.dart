@@ -114,7 +114,7 @@ class _InputScreenState extends State<InputScreen> {
                   return null;
                 },
               ),
-              const SizedBox(height: 48),
+              const SizedBox(height: 38),
               ElevatedButton(
                 onPressed: _generateInvoice,
                 style: ElevatedButton.styleFrom(
